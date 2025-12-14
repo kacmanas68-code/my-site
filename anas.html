@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>A</title>
+  <style>
+    body {font-family:'Segoe UI',Tahoma,sans-serif;margin:0;background:#f4f6f8;color:#333;}
+    header {background:linear-gradient(135deg,#0f2027,#203a43,#2c5364);color:#fff;padding:40px 20px;text-align:center;}
+    header h1 {margin:10px 0 5px;font-size:36px;}
+    header p {margin:0;font-size:18px;opacity:.9;}
+    .profile-img {width:180px;height:180px;border-radius:50%;object-fit:cover;box-shadow:0 6px 16px rgba(0,0,0,.15);}
+    .container {max-width:900px;margin:40px auto;padding:0 20px;}
+    .card {background:#fff;border-radius:14px;padding:25px;margin-bottom:25px;box-shadow:0 8px 20px rgba(0,0,0,.08);} 
+    .card h2 {margin-top:0;color:#203a43;}
+    ul {padding-right:20px;}
+    .gallery {display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:15px;}
+    .gallery img {width:100%;height:160px;object-fit:cover;border-radius:12px;box-shadow:0 6px 16px rgba(0,0,0,.12);} 
+    footer {text-align:center;padding:20px;color:#777;}
+      .toggle {position:fixed;left:20px;bottom:20px;background:#203a43;color:#fff;border:none;padding:10px 14px;border-radius:20px;cursor:pointer;box-shadow:0 4px 12px rgba(0,0,0,.2);} 
+    body.dark {background:#121212;color:#eee;}
+    body.dark header {background:linear-gradient(135deg,#000428,#004e92);} 
+    body.dark .card {background:#1e1e1e;color:#eee;}
+    body.dark footer {color:#aaa;} 
+    .card {animation:fadeUp .8s ease both;}
+    @keyframes fadeUp {from{opacity:0;transform:translateY(20px);}to{opacity:1;transform:translateY(0);}}
+  </style>
+</head>
+<body>
+  <header>
+    <img src="WhatsApp Image 2025-12-13 at 20.01.33_4e6179e0.jpg" alt="Anas Karkouch" class="profile-img" />
+    <h1>Anas Karkouch</h1>
+    <p>ANAS • 20 ans • Marrakech </p>
+  </header>
+
+  <div class="container">
+    <div class="card">
+      <h2>Aji b3da chkoun ntaa HH </h2>
+      <p>Ana smyti <strong>ANAS</strong> kan9ra f <strong>RACINE</strong> ylh bdit fhad domaine w nchaalah kanhss brasi an3ti feh u l3ziz 3la mimto 3mro mytkhes </p>
+    </div>
+
+    <div class="card">
+      <h2>Ahsn haja 3ndi</h2>
+      <ul>
+        <li>bien sur n3as hhhhh😴</li>
+        <li>l9es darouri🍔</li>
+        <li>Lkora darouri odima barcaa ⚽ (FC Barcelona)</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h2>ahsn shab (les managers hahahaha)</h2>
+      <p>Mohamed Jad • Khalid Agadiiiiiiiir</p>
+    </div>
+
+    <div class="card">
+      <h2>History of football</h2>
+      <div class="gallery">
+        <img src="fc-barcelonas-argentinian-messi-celebrates-his-goal-against-albacete-during-their-spanish.webp" alt="FC Barcelona Logo" />
+        
+        <img src="MV5BZmJhZjZjN2YtODE4ZS00MDc2LWJhM2EtNmQzYjlkYzEyMmE4XkEyXkFqcGc@.webp" alt="Food" />
+        <img src="messi-goat-concept-photo-x9n7lvn12xmq6i56.webp" alt="Sleep" />
+      </div>
+    </div>
+
+    <div class="card">
+      <h2>Contact </h2>
+      <p>
+        📸 Instagram: <a href="https://www.instagram.com/ansuyvor" target="_blank">@ansuyvor</a><br />
+        👻 Snapchat: <a href="https://www.snapchat.com/add/an_asss0" target="_blank">an_asss0</a><br />
+        📧 Email: <a href="mailto:anaskarkoch9@gmail.com">anaskarkoch9@gmail.com</a><br />
+        📞 Phone: <a href="tel:+212772294912">0772294912</a>
+      </p>
+    </div>
+      <p style="font-size:14px;opacity:.7;margin-top:10px">9reb n7ekmouha ajmy</p>
+    </div>
+  </div>
+
+  <footer>
+    © 2025 Anas Karkouch 
+  </footer>
+  <button class="toggle" onclick="document.body.classList.toggle('dark')">🌙 Dark Mode</button>
+</body>
+</html>
